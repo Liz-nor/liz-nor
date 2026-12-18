@@ -1,6 +1,12 @@
-# Hi, I'm Lise Ervik Hedum 👋
+<p align="center">
+  <img src="logoCursive.png" alt="Lise Ervik Hedum logo" width="180">
+</p>
 
-### Front-end Developer | Registered Nurse | Health Technology Enthusiast
+<h1 align="center">Hi, I'm Lise Ervik Hedum 👋 </h1>
+
+<p align="center">
+  Front-end Developer · Registered Nurse · Health Technology Enthusiast
+</p>
 
 I'm a front-end developer based in Norway, with a professional background 
 in nursing and healthcare leadership.
@@ -21,6 +27,10 @@ technology, and how thoughtful digital solutions can improve everyday life.
 - 🏥 Particularly interested in digital health and welfare technology
 - 📍 Based in Norway
 
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap,vite,git,github,figma,vscode&perline=6" alt="My technology stack">
+</p>
+
 ## 🛠️ Technologies & Tools
 
 **Languages**
@@ -37,6 +47,17 @@ Figma · Responsive Design · UI/UX · Accessibility
 
 ## 🚀 Featured Projects
 
+<p align="center">
+  <a href="https://github.com/Liz-nor/roveniq">
+    <img src="homepage.png" width="32%" alt="Roveniq">
+  </a>
+ <a href="https://github.com/Liz-nor/SemesterProject2">
+    <img src="NordBid.png" width="32%" alt="Auction platform">
+  </a>
+   <a href="https://github.com/Liz-nor/JSF">
+    <img src="Nori.png" width="32%" alt="Online shop">
+  </a>
+</p>
 ### Roveniq
 An accommodation booking platform built with React and TypeScript,
 featuring venue management, booking calendars and authentication.
