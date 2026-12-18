@@ -60,7 +60,7 @@ featuring venue management, booking calendars and authentication.
 A responsive e-commerce application featuring product search,
 shopping cart management and a checkout experience.
 
- 
+ <p align="center">
 <a href="https://github.com/Liz-nor/JSF">
     <img src="Nori.png" width="32%" alt="Nori Online shop">
   </a>
@@ -69,10 +69,11 @@ shopping cart management and a checkout experience.
   ### NordBid Auction Platform
 An online auction platform where users can create listings,
 place bids and manage their profiles.
-
+<p align="center">
    <a href="https://github.com/Liz-nor/SemesterProject2">
     <img src="NordBid.png" width="32%" alt="NordBid Auction platform">
   </a>
+</p>
 
 
 ## 🤝 Let's connect
