@@ -1,23 +1,61 @@
-# Hi there 👋
+# Hi, I'm Lise Ervik Hedum 👋
 
-### My name is Lise (also know as Liz to my friends around the world🌍) and I am a Frontend developer student.
+### Front-end Developer | Registered Nurse | Health Technology Enthusiast
 
-- 🔭 I’m currently working on my last year of Frontend development.
-- 🌱 I’m desperatly trying to learn JavaScript but find it really challenging (but hey, thats what we are here for right?)
-- 🤔 I’m looking for an opportunity to develop technology that helps the elderly and people with dementia live at home for longer.
-- 💬 Ask me about anything but dont always expect a straight answer🤭
-- 😄 Pronouns: she/her
-- ⚡ Fun fact: I previously used to stream and  want to pick this up again after my studies are finished🎮
+I'm a front-end developer based in Norway, with a professional background 
+in nursing and healthcare leadership.
 
-### 📫 Contact me: <br>
-<a href="https://www.linkedin.com/in/lise-ervik-9b688b237/">![Static Badge](https://img.shields.io/badge/LinkedIn-blue)
-</a>
+My experience in healthcare has shaped the way I approach development, 
+with a strong focus on accessibility, usability and understanding 
+real user needs.
 
-![Static Badge](https://img.shields.io/badge/HTML-blue)
-![Static Badge](https://img.shields.io/badge/CSS-blue)
-![Static Badge](https://img.shields.io/badge/JavaScript-blue)
-![Static Badge](https://img.shields.io/badge/React-blue)
-![Static Badge](https://img.shields.io/badge/Typescript-blue)
-![Static badge](https://img.shields.io/badge/Tailwind-blue)
-![Static Badge](https://img.shields.io/badge/Canva-blue)
-![Static Badge](https://img.shields.io/badge/Figma-blue)
+I'm particularly interested in the intersection of healthcare and 
+technology, and how thoughtful digital solutions can improve everyday life.
+
+## 👩‍💻 About me
+
+- 🎓 Studying Front-end Development at Noroff
+- 🩺 Background in nursing and healthcare leadership
+- 🌱 Currently expanding my knowledge of React and TypeScript
+- 💡 Passionate about accessible and intuitive user experiences
+- 🏥 Particularly interested in digital health and welfare technology
+- 📍 Based in Norway
+
+## 🛠️ Technologies & Tools
+
+**Languages**
+Tailwind  · CSS · JavaScript · TypeScript
+
+**Frameworks & Libraries**
+React · Tailwind CSS · Bootstrap · Zustand · TanStack Router
+
+**Development Tools**
+Git · GitHub · VS Code · Vite · Netlify
+
+**Design**
+Figma · Responsive Design · UI/UX · Accessibility
+
+## 🚀 Featured Projects
+
+### Roveniq
+An accommodation booking platform built with React and TypeScript,
+featuring venue management, booking calendars and authentication.
+
+### Online Shop
+A responsive e-commerce application featuring product search,
+shopping cart management and a checkout experience.
+
+### Auction Platform
+An online auction platform where users can create listings,
+place bids and manage their profiles.
+
+## 🤝 Let's connect
+
+- Portfolio: [Visit my portfolio](portfolioliz.netlify.app)
+- LinkedIn: [Lise Ervik Hedum](https://www.linkedin.com/in/lise-ervik-9b688b237/)
+- Email: [Get in touch](mailto:lise.ervik@gmail.com)
+
+---
+
+*Combining healthcare experience with technology to create 
+meaningful digital experiences.*
