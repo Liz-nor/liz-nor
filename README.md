@@ -49,13 +49,13 @@ Figma · Responsive Design · UI/UX · Accessibility
 
 <p align="center">
   <a href="https://github.com/Liz-nor/roveniq">
-    <img src="homepage.png" width="32%" alt="Roveniq">
+    <img src="home.png" width="32%" alt="Roveniq">
   </a>
  <a href="https://github.com/Liz-nor/SemesterProject2">
-    <img src="NordBid.png" width="32%" alt="Auction platform">
+    <img src="NordBid.png" width="32%" alt="NordBid Auction platform">
   </a>
    <a href="https://github.com/Liz-nor/JSF">
-    <img src="Nori.png" width="32%" alt="Online shop">
+    <img src="Nori.png" width="32%" alt="Nori Online shop">
   </a>
 </p>
 ### Roveniq
