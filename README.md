@@ -16,6 +16,8 @@
 ![Static Badge](https://img.shields.io/badge/HTML-orange)
 ![Static Badge](https://img.shields.io/badge/CSS-purple)
 ![Static Badge](https://img.shields.io/badge/JavaScript-yellow)
-
+![Static Badge](https://img.shields.io/badge/React-blue)
+![Static Badge](https://img.shields.io/badge/Typescript-blue)
+![Static badge](https://img.shields.io/badge/Tailwind-blue)
 ![Static Badge](https://img.shields.io/badge/Canva-blue)
 ![Static Badge](https://img.shields.io/badge/Figma-green)
