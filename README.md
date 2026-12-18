@@ -13,11 +13,11 @@
 <a href="https://www.linkedin.com/in/lise-ervik-9b688b237/">![Static Badge](https://img.shields.io/badge/LinkedIn-blue)
 </a>
 
-![Static Badge](https://img.shields.io/badge/HTML-orange)
-![Static Badge](https://img.shields.io/badge/CSS-purple)
-![Static Badge](https://img.shields.io/badge/JavaScript-yellow)
+![Static Badge](https://img.shields.io/badge/HTML-blue)
+![Static Badge](https://img.shields.io/badge/CSS-blue)
+![Static Badge](https://img.shields.io/badge/JavaScript-blue)
 ![Static Badge](https://img.shields.io/badge/React-blue)
 ![Static Badge](https://img.shields.io/badge/Typescript-blue)
 ![Static badge](https://img.shields.io/badge/Tailwind-blue)
 ![Static Badge](https://img.shields.io/badge/Canva-blue)
-![Static Badge](https://img.shields.io/badge/Figma-green)
+![Static Badge](https://img.shields.io/badge/Figma-blue)
