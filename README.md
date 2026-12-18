@@ -47,28 +47,33 @@ Figma · Responsive Design · UI/UX · Accessibility
 
 ## 🚀 Featured Projects
 
+### Roveniq Booking platform
+An accommodation booking platform built with React and TypeScript,
+featuring venue management, booking calendars and authentication.
+
 <p align="center">
   <a href="https://github.com/Liz-nor/roveniq">
     <img src="home.png" width="32%" alt="Roveniq">
   </a>
- <a href="https://github.com/Liz-nor/SemesterProject2">
-    <img src="NordBid.png" width="32%" alt="NordBid Auction platform">
-  </a>
-   <a href="https://github.com/Liz-nor/JSF">
-    <img src="Nori.png" width="32%" alt="Nori Online shop">
-  </a>
-</p>
-### Roveniq
-An accommodation booking platform built with React and TypeScript,
-featuring venue management, booking calendars and authentication.
 
-### Online Shop
+  ### Nori Online Shop
 A responsive e-commerce application featuring product search,
 shopping cart management and a checkout experience.
 
-### Auction Platform
+ 
+<a href="https://github.com/Liz-nor/JSF">
+    <img src="Nori.png" width="32%" alt="Nori Online shop">
+  </a>
+</p>
+
+  ### NordBid Auction Platform
 An online auction platform where users can create listings,
 place bids and manage their profiles.
+
+   <a href="https://github.com/Liz-nor/SemesterProject2">
+    <img src="NordBid.png" width="32%" alt="NordBid Auction platform">
+  </a>
+
 
 ## 🤝 Let's connect
 
