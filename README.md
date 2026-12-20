@@ -26,6 +26,7 @@ technology, and how thoughtful digital solutions can improve everyday life.
 - 💡 Passionate about accessible and intuitive user experiences
 - 🏥 Particularly interested in digital health and welfare technology
 - 📍 Based in Norway
+--- 
 
 ![github stats](https://github-readme-stats.vercel.app/api?username=liz-nor&show_icons=true&theme=radical)
 
