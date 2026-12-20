@@ -27,7 +27,7 @@ technology, and how thoughtful digital solutions can improve everyday life.
 - 🏥 Particularly interested in digital health and welfare technology
 - 📍 Based in Norway
 
-
+![github stats](https://github-readme-stats.vercel.app/api?username=liz-nor&show_icons=true&theme=radical)
 
 ## 🛠️ Technologies & Tools
 <p align="left">
@@ -45,8 +45,6 @@ featuring venue management, booking calendars and authentication.
     <img src="home.png" width="32%" alt="Roveniq">
   </a>
 
-
-![github stats](https://github-readme-stats.vercel.app/api?username=liz-nor&show_icons=true&theme=radical)
 
   ### Nori Online Shop
 A responsive e-commerce application featuring product search,
