@@ -27,23 +27,12 @@ technology, and how thoughtful digital solutions can improve everyday life.
 - 🏥 Particularly interested in digital health and welfare technology
 - 📍 Based in Norway
 
+
+
+## 🛠️ Technologies & Tools
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap,vite,git,github,figma,vscode&perline=6" alt="My technology stack">
 </p>
-
-## 🛠️ Technologies & Tools
-
-**Languages**
-Tailwind  · CSS · JavaScript · TypeScript
-
-**Frameworks & Libraries**
-React · Tailwind CSS · Bootstrap · Zustand · TanStack Router
-
-**Development Tools**
-Git · GitHub · VS Code · Vite · Netlify
-
-**Design**
-Figma · Responsive Design · UI/UX · Accessibility
 
 ## 🚀 Featured Projects
 
@@ -55,6 +44,9 @@ featuring venue management, booking calendars and authentication.
   <a href="https://github.com/Liz-nor/roveniq">
     <img src="home.png" width="32%" alt="Roveniq">
   </a>
+
+
+![github stats](https://github-readme-stats.vercel.app/api?username=liz-nor&show_icons=true&theme=radical)
 
   ### Nori Online Shop
 A responsive e-commerce application featuring product search,
